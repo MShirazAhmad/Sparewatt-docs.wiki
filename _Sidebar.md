@@ -26,6 +26,7 @@
 - [Files and storage](Files-and-storage)
 - [Switches](Switches)
 - [Dashboard, history and this app](Dashboard-history-and-this-app)
+- [AI Assistant](AI-Assistant)
 
 **Reference**
 

@@ -26,6 +26,7 @@ catalogue and everyday scenarios ("a full day on battery", "the battery drops ov
 | Latest File, Shelf, caches, Downloads tidy-up, clipboard | [Files and storage](Files-and-storage) |
 | Local services on/off | [Switches](Switches) |
 | Dashboard, Mac health, history, Startup Items, This App | [Dashboard, history and this app](Dashboard-history-and-this-app) |
+| AI Assistant: an MCP server for Claude Code, Codex and other assistants | [AI Assistant](AI-Assistant) |
 
 ## Guide
 

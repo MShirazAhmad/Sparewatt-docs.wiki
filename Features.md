@@ -59,6 +59,7 @@ answers three questions from the menu bar:
 | History and CSV export | look back 30 days | every battery stretch with its top apps | [Dashboard, history and this app](Dashboard-history-and-this-app#history) |
 | Startup Items | what starts on its own | spot background helpers | [Dashboard, history and this app](Dashboard-history-and-this-app#startup-items) |
 | This App | Sparewatt's own cost | a monitor that watches itself | [Dashboard, history and this app](Dashboard-history-and-this-app#this-app) |
+| AI Assistant (MCP server) | let Claude Code, Codex, Cursor or any MCP app read the readings | ask "why?" in plain words, answered from live data | [AI Assistant](AI-Assistant) |
 
 ## Use cases: which features help when
 
@@ -77,5 +78,7 @@ answers three questions from the menu bar:
 **Writing and sending files all day.** Use [Latest File](Files-and-storage#latest-file) to drag what you just exported, the [Shelf](Files-and-storage#the-shelf) to collect attachments from several folders, and the [clipboard](Files-and-storage#clipboard) to paste references as plain text.
 
 **Charging problems.** The [charger check](Power#charger-check) catches a charger that's too small. ["Battery state doesn't add up"](Battery#battery-state-doesnt-add-up) catches a charge limiter that isn't holding. [Power flow](Power#power-flow) shows how fast it really charges.
+
+**Asking an AI assistant instead of reading panels.** Turn on the [MCP server](AI-Assistant) and ask Claude Code, Codex or another assistant "what is draining my battery?" or "which app used the most memory today?". It reads the same lists and history you see. Turn on *Allow changes* only if you want it to switch services or quit apps for you.
 
 **A new or second-hand Mac.** Look at [battery health and wear](Battery#battery-card), [Startup Items](Dashboard-history-and-this-app#startup-items) for what installs left behind, and [Mac health](Dashboard-history-and-this-app#overview-and-mac-health) for anything that needs action.
