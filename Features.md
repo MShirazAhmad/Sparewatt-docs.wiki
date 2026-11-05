@@ -1,0 +1,81 @@
+Every Sparewatt feature: what it is for, what it does, when to use it, and what you gain. The [guide](Home#guide) explains
+how to use the app step by step; these pages go feature by feature.
+
+## What Sparewatt is for
+
+A Mac shows you **that** the battery drains, the fan spins or the disk is full — not **why**, and not what to do. Sparewatt
+answers three questions from the menu bar:
+
+1. **What is my Mac doing right now?** Live processor, graphics, memory, storage, temperature, network, battery and power
+   readings, in plain words.
+2. **Who is doing it?** Every reading names the apps and background processes behind it, explains cryptic macOS parts,
+   learns what is normal and flags what isn't.
+3. **What can I do about it?** Quit what you don't use, freeze what you need later, change what the Mac may do on battery,
+   switch local services off, clean up storage — all with confirmation and nothing deleted outright.
+
+## Catalogue
+
+| Feature | Purpose | Main benefit | Page |
+|---|---|---|---|
+| Live readings | see how hard the Mac works at a glance | one look, real numbers | [Menu bar](Menu-bar) |
+| One grouped item | save menu bar space | nothing hidden behind the notch | [Menu bar](Menu-bar#one-grouped-item) |
+| Hover panels | details without opening a window | "which app?" in one mouse move | [Menu bar](Menu-bar#hover-panels) |
+| Colours by value, red warnings, drain colours | spot trouble without reading numbers | calm until something is unusual | [Menu bar](Menu-bar#colours-by-value) |
+| Hidden-item check | know when macOS hides the menu bar item | no "the app vanished" | [Menu bar](Menu-bar#hidden-item-check) |
+| Processor and graphics panels | find out who uses the chip | per-app graphics, cores, 2-min peaks | [Processor, graphics and memory](Processor-graphics-and-memory) |
+| Memory panel and forecast | know whether memory is the bottleneck | pressure and swap, warned before slowdowns | [Processor, graphics and memory](Processor-graphics-and-memory#memory-panel) |
+| Temperature and fans | how hot each part is | plain verdicts, no made-up zeros | [Temperature, network and storage space](Temperature-network-and-storage-space) |
+| Network | who downloads and uploads | catches background transfers | [Temperature, network and storage space](Temperature-network-and-storage-space#network) |
+| Storage space | where the space went | purgeable space and System Data explained | [Temperature, network and storage space](Temperature-network-and-storage-space#storage-space) |
+| "Using the most" lists | name the apps behind every number | plain words for cryptic processes | [Who is using it](Who-is-using-it) |
+| Look closer, Quit / Force Quit | stop exactly the process that misbehaves | system processes protected | [Who is using it](Who-is-using-it#look-closer-then-quit-or-force-quit) |
+| Who is using … (by kind) | macOS, AI, sync or your apps? | know whether to wait or act | [Who is using it](Who-is-using-it#who-is-using--by-kind) |
+| Background activity and normal levels | find real anomalies | learns this Mac's normal | [Who is using it](Who-is-using-it#background-activity-and-what-is-normal) |
+| Busy with no window | catch hidden apps working hard | invisible drains made visible | [Who is using it](Who-is-using-it#busy-with-no-window-on-screen) |
+| Watchlist | be told when a chosen app overuses | precise, quiet, battery-aware | [Who is using it](Who-is-using-it#watchlist) |
+| Battery readings and charge state | the true state, not a guess | real fill to 0.1%, measured current | [Battery](Battery) |
+| "Battery state doesn't add up" | catch failing limiters and weak chargers | found in a minute, not weeks | [Battery](Battery#battery-state-doesnt-add-up) |
+| Charge plan | when will I reach 20%? | based on your usual use | [Battery](Battery#charge-plan) |
+| Battery wear | how fast the battery ages | months until 80% | [Battery](Battery#battery-wear) |
+| While asleep | why the battery dropped overnight | names the wake reasons | [Battery](Battery#while-asleep-last-24-hours) |
+| Time left at this rate, power flow | where the energy goes now | instant feedback as you work | [Power](Power) |
+| Power going out to USB devices | what charging a phone or powering a drive costs | measured per port, not the allowance | [Power](Power#power-going-out-to-usb-devices) |
+| Charger check | catch a charger that can't keep up | explains a draining "plugged-in" Mac | [Power](Power#charger-check) |
+| Power per app | which app costs battery time | watts and minutes per app | [Power](Power#power-per-app-share-of-battery-drain) |
+| Idle apps on battery | quit forgotten apps that cost real time | speaks only when worth it | [Power](Power#idle-apps-on-battery) |
+| Battery used per app, 7 days | the week's biggest battery users | decisions from real use | [Power](Power#battery-used-per-app-last-7-days) |
+| Energy mode | Low Power / High Power per power source | no System Settings digging | [Power controls](Power-controls) |
+| On Battery settings | what the Mac may do unplugged | overnight drain fixed in one page | [Power controls](Power-controls#on-battery-settings) |
+| Extreme Saver | every saving in one switch | freezes apps without losing work | [Power controls](Power-controls#extreme-saver) |
+| Profiles | situation presets | one click per situation | [Power controls](Power-controls#profiles) |
+| Alerts and notifications | told once, when it matters | no repeated nagging | [Alerts and notifications](Alerts-and-notifications) |
+| Latest File | the newest file, ready to drag | no Finder hunting | [Files and storage](Files-and-storage) |
+| The Shelf, floating Shelf, drop zone | collect files, then move or send together | fewer drags, fewer windows | [Files and storage](Files-and-storage#the-shelf) |
+| App caches | find and clear big caches | to the Trash, or kept under a limit | [Files and storage](Files-and-storage#app-caches) |
+| Downloads tidy-up | old installers and duplicates out | GBs back in a click | [Files and storage](Files-and-storage#downloads-tidy-up) |
+| Clipboard | recent copies, pasted as plain text | no stray formatting, secrets skipped | [Files and storage](Files-and-storage#clipboard) |
+| Switches | local services on/off | see and stop background servers | [Switches](Switches) |
+| Dashboard, Overview, Mac health | everything in one window | "All good" or exactly what to look at | [Dashboard, history and this app](Dashboard-history-and-this-app) |
+| History and CSV export | look back 30 days | every battery stretch with its top apps | [Dashboard, history and this app](Dashboard-history-and-this-app#history) |
+| Startup Items | what starts on its own | spot background helpers | [Dashboard, history and this app](Dashboard-history-and-this-app#startup-items) |
+| This App | Sparewatt's own cost | a monitor that watches itself | [Dashboard, history and this app](Dashboard-history-and-this-app#this-app) |
+
+## Use cases: which features help when
+
+**A full day on battery (lectures, conference, travel).** In the morning, check the [charge plan](Battery#charge-plan). Pick the *Lecture* or *Travel* [profile](Power-controls#profiles). Let [idle-app suggestions](Power#idle-apps-on-battery) close what you forgot. Set [Extreme Saver](Power-controls#extreme-saver) to turn on by itself at 20%. Afterwards, [History](Dashboard-history-and-this-app#history) shows what the day cost.
+
+**"My battery drains fast and I don't know why."** Open [power per app](Power#power-per-app-share-of-battery-drain) and the [time left at this rate](Power#time-left-at-this-rate). Check [background activity](Who-is-using-it#background-activity-and-what-is-normal) for anything unusual and [busy with no window](Who-is-using-it#busy-with-no-window-on-screen) for hidden apps. Then add a [Watchlist](Who-is-using-it#watchlist) rule for the offender.
+
+**The battery drops overnight.** [While asleep](Battery#while-asleep-last-24-hours) names the wake reasons. Turn off Power Nap and network wakes in [On Battery settings](Power-controls#on-battery-settings).
+
+**Running local AI models or dev servers.** Put Ollama, LM Studio, databases and web servers on [Switches](Switches) with *Stop on battery*. Watch the [graphics panel](Processor-graphics-and-memory#graphics-panel) and [memory pressure](Processor-graphics-and-memory#memory-panel) while a model runs.
+
+**The Mac is hot or loud.** The [temperature panel](Temperature-network-and-storage-space#temperature-and-fans) shows which part is hot and the fan speed. The processor and graphics lists name the app, and [Quit / Force Quit](Who-is-using-it#look-closer-then-quit-or-force-quit) stops a runaway process.
+
+**The disk is almost full.** See [where the space went](Temperature-network-and-storage-space#storage-space), including purgeable space and System Data. Then use [Downloads tidy-up](Files-and-storage#downloads-tidy-up) and [app caches](Files-and-storage#app-caches). The *Storage almost full* notification warns before it gets critical.
+
+**Writing and sending files all day.** Use [Latest File](Files-and-storage#latest-file) to drag what you just exported, the [Shelf](Files-and-storage#the-shelf) to collect attachments from several folders, and the [clipboard](Files-and-storage#clipboard) to paste references as plain text.
+
+**Charging problems.** The [charger check](Power#charger-check) catches a charger that's too small. ["Battery state doesn't add up"](Battery#battery-state-doesnt-add-up) catches a charge limiter that isn't holding. [Power flow](Power#power-flow) shows how fast it really charges.
+
+**A new or second-hand Mac.** Look at [battery health and wear](Battery#battery-card), [Startup Items](Dashboard-history-and-this-app#startup-items) for what installs left behind, and [Mac health](Dashboard-history-and-this-app#overview-and-mac-health) for anything that needs action.

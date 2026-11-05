@@ -1,0 +1,60 @@
+Everything here is in the **Storage** panel (hover the STORAGE part, or press ⌥⌘V from anywhere).
+
+## Latest File
+
+The newest file you saved or downloaded, ready to drag into a mail, a chat or an upload box, plus the next 4 newest.
+Sparewatt finds them through Spotlight. macOS leaves Desktop, Documents and Downloads out of those results, so new files
+there don't show, and the card says which of your folders it can't see. Downloads joins in once you have clicked *Look*
+in Downloads tidy-up and macOS has let Sparewatt read it.
+
+Narrow it down on Dashboard → Menu Bar → *Latest File — where to look*: pick folders (everything inside them counts)
+and file types (for example `pdf docx png`). With no folders chosen, the whole home folder is searched.
+
+## The Shelf
+
+A holding place for files on the way somewhere else.
+
+- **Drop files on the menu bar item** (or the Storage panel's Shelf) to keep them there.
+- Drag them out again — all at once or one by one — into any app or folder.
+- From the Shelf: Move to, AirDrop, Zip, Copy path, Open with, Trash. Trash asks for a second click within 3 seconds,
+  in the Shelf card and the floating Shelf alike (the files go to the Trash and can be put back).
+- **Folder chips**: drop on one to move files there. Moves stay moves on the same disk, become copies to another disk;
+  hold ⌥ while dropping to copy.
+- While you drag files anywhere, a **drop zone follows a little behind the pointer**; optionally, **shaking** the pointer
+  opens a floating Shelf.
+- Files leave the Shelf once dragged out.
+
+The Shelf's options (the trailing drop zone, shake to open, taking files off once dragged out, the folder chips) are on
+Dashboard → **Shelf, Profiles & Alerts** (by default: trailing zone on, shake off, take off after dragging on, folder
+chips for Downloads and Desktop).
+
+The Shelf holds references to your files, not copies, and remembers them across restarts.
+
+## Where the space went
+
+The biggest folders in your home folder, with sizes kept between counts and growth since the last count. Click a folder
+to look inside it. Folders macOS protects (Desktop, Documents, Downloads, Library, Pictures, Movies, Music) are skipped
+so no "access blocked" warning appears.
+
+## App caches
+
+Each app's cache with its size, a button to clear it (files go to the Trash), and optional size limits that clear
+automatically — only ever inside `~/Library/Caches`. A cache that takes over 15 seconds to count shows what was counted
+by then ("> 2.1 GB").
+
+## Downloads tidy-up
+
+**Look** finds old installers (`.dmg`, `.pkg`, `.iso` over a week old) and duplicate downloads ("report (2).pdf" next to
+"report.pdf" of the same size). The first time, macOS asks whether Sparewatt may see your Downloads folder. The 30
+largest are listed; tick the ones to remove (*Select all* ticks only those) and
+move them to the Trash — Sparewatt asks first.
+
+## Clipboard
+
+Recent copied text, kept **in memory only** (passwords are skipped). Click an entry to copy it back as plain text, drag
+it anywhere, or pin the ones you reuse. How many to keep: Dashboard → Menu Bar → *Details*.
+
+## Storage alerts
+
+Optional: the storage part turns orange when memory spills to the disk (swap) above a size you choose, and shows
+read/write speed during big copies.
