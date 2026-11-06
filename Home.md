@@ -3,8 +3,8 @@
 <h1 align="center">Sparewatt documentation</h1>
 
 <p align="center">
-<a href="https://github.com/MShirazAhmad/Sparewatt-docs/releases/latest"><img src="https://img.shields.io/github/downloads/MShirazAhmad/Sparewatt-docs/total?label=downloads&color=2ea44f" alt="Total downloads"></a>
-<a href="https://github.com/MShirazAhmad/Sparewatt-docs/releases/latest"><img src="https://img.shields.io/github/v/release/MShirazAhmad/Sparewatt-docs?label=latest" alt="Latest release"></a>
+<a href="https://github.com/MShirazAhmad/Sparewatt-docs/releases/latest"><img src="https://badgen.net/github/assets-dl/MShirazAhmad/Sparewatt-docs?label=downloads&color=green&scale=1.4" alt="Total downloads"></a>
+<a href="https://github.com/MShirazAhmad/Sparewatt-docs/releases/latest"><img src="https://img.shields.io/badge/latest-v1.4-blue" alt="Latest release"></a>
 <img src="https://img.shields.io/badge/macOS-14%2B-blue" alt="macOS 14 or later">
 <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free">
 </p>
@@ -12,6 +12,8 @@
 <p align="center">How to use Sparewatt, the macOS menu bar app that shows what your Mac's processor, graphics, memory, storage, battery and power are doing — and helps you keep battery time for the things you actually use.</p>
 
 <p align="center"><img src="images/linkedin-cover.jpg" width="900" alt="Sparewatt: a free menu bar monitor and power saver for macOS"></p>
+
+<p align="center"><img src="images/sparewatt-demo.gif" width="900" alt="Sparewatt in 30 seconds"></p>
 
 This repository holds **documentation only** — no app code. The app itself lives in its own repository.
 
@@ -33,6 +35,12 @@ finding out why. So I put everything I needed into the menu bar:
 - **Net** — internet traffic, up and down.
 - **Battery status** — true tracking from the battery's measured charge (mAh), not just a rounded percentage.
 - **Adapter** — clearly shows where the power comes from and which part is taking it. ([Power](Power))
+
+**The result.** Here is my menu bar on battery with Sparewatt doing its job: only 2 of my 12 background services
+switched on, the processor at 26% and the graphics chip at 4%. The Mac draws about 13 W, and with 85.7% left macOS
+estimates **6 hours 26 minutes** — where the same Mac used to be empty in about an hour.
+
+<p align="center"><img src="images/battery-proof.png" width="760" alt="Sparewatt menu bar on battery: 2 of 12 switches on, CPU 26%, GPU 4%, 85.7% with 6:26 left, drawing 13 W"></p>
 
 So I started listing what I actually needed. When I need the battery to last, which app should I close? Which apps
 can keep running without costing much? What is quietly draining it right now? I kept asking an AI coding assistant to
