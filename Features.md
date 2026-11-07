@@ -81,4 +81,4 @@ answers three questions from the menu bar:
 
 **Asking an AI assistant instead of reading panels.** Turn on the [MCP server](AI-Assistant) and ask Claude Code, Codex or another assistant "what is draining my battery?" or "which app used the most memory today?". It reads the same lists and history you see. Turn on *Allow changes* only if you want it to switch services or quit apps for you.
 
-**A new or second-hand Mac.** Look at [battery health and wear](Battery#battery-card), [Startup Items](Dashboard-history-and-this-app#startup-items) for what installs left behind, and [Mac health](Dashboard-history-and-this-app#overview-and-mac-health) for anything that needs action.
+**A new or second-hand Mac.** Look at [battery health and wear](Battery#health-card), [Startup Items](Dashboard-history-and-this-app#startup-items) for what installs left behind, and [Mac health](Dashboard-history-and-this-app#overview-and-mac-health) for anything that needs action.
