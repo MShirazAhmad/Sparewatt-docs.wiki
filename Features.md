@@ -38,7 +38,7 @@ answers three questions from the menu bar:
 | Charge plan | when will I reach 20%? | based on your usual use | [Battery](Battery#charge-plan) |
 | Battery wear | how fast the battery ages | months until 80% | [Battery](Battery#battery-wear) |
 | While asleep | why the battery dropped overnight | names the wake reasons | [Battery](Battery#while-asleep-last-24-hours) |
-| Time left at this rate, power flow | where the energy goes now | instant feedback as you work | [Power](Power) |
+| Time left, power flow | where the energy goes now | one time-left figure everywhere | [Power](Power) |
 | Power going out to USB devices | what charging a phone or powering a drive costs | measured per port, not the allowance | [Power](Power#power-going-out-to-usb-devices) |
 | Charger check | catch a charger that can't keep up | explains a draining "plugged-in" Mac | [Power](Power#charger-check) |
 | Power per app | which app costs battery time | watts and minutes per app | [Power](Power#power-per-app-share-of-battery-drain) |
@@ -65,7 +65,7 @@ answers three questions from the menu bar:
 
 **A full day on battery (lectures, conference, travel).** In the morning, check the [charge plan](Battery#charge-plan). Pick the *Lecture* or *Travel* [profile](Power-controls#profiles). Let [idle-app suggestions](Power#idle-apps-on-battery) close what you forgot. Set [Extreme Saver](Power-controls#extreme-saver) to turn on by itself at 20%. Afterwards, [History](Dashboard-history-and-this-app#history) shows what the day cost.
 
-**"My battery drains fast and I don't know why."** Open [power per app](Power#power-per-app-share-of-battery-drain) and the [time left at this rate](Power#time-left-at-this-rate). Check [background activity](Who-is-using-it#background-activity-and-what-is-normal) for anything unusual and [busy with no window](Who-is-using-it#busy-with-no-window-on-screen) for hidden apps. Then add a [Watchlist](Who-is-using-it#watchlist) rule for the offender.
+**"My battery drains fast and I don't know why."** Open [power per app](Power#power-per-app-share-of-battery-drain) and the [time left](Power#time-left). Check [background activity](Who-is-using-it#background-activity-and-what-is-normal) for anything unusual and [busy with no window](Who-is-using-it#busy-with-no-window-on-screen) for hidden apps. Then add a [Watchlist](Who-is-using-it#watchlist) rule for the offender.
 
 **The battery drops overnight.** [While asleep](Battery#while-asleep-last-24-hours) names the wake reasons. Turn off Power Nap and network wakes in [On Battery settings](Power-controls#on-battery-settings).
 
