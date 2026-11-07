@@ -31,6 +31,7 @@
 **Reference**
 
 - [Keyboard shortcuts](Keyboard-shortcuts)
+- [Links for Shortcuts and scripts](Links-for-Shortcuts-and-scripts)
 - [Where Sparewatt keeps its data](Data-files)
 - [Changelog](Changelog)
 - [Research](Research)

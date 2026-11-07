@@ -4,7 +4,7 @@
 
 <p align="center">
 <a href="https://github.com/MShirazAhmad/Sparewatt-docs/releases/latest"><img src="https://badgen.net/github/assets-dl/MShirazAhmad/Sparewatt-docs?label=downloads&color=green&scale=1.4" alt="Total downloads"></a>
-<a href="https://github.com/MShirazAhmad/Sparewatt-docs/releases/latest"><img src="https://img.shields.io/badge/latest-v1.4-blue" alt="Latest release"></a>
+<a href="https://github.com/MShirazAhmad/Sparewatt-docs/releases/latest"><img src="https://img.shields.io/badge/latest-v1.8-blue" alt="Latest release"></a>
 <img src="https://img.shields.io/badge/macOS-14%2B-blue" alt="macOS 14 or later">
 <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free">
 </p>
@@ -64,17 +64,17 @@ catalogue and everyday scenarios ("a full day on battery", "the battery drops ov
 
 | Area | Page |
 |---|---|
-| Menu bar: readings, grouped item with outline, hover panels, colours, warnings | [Menu bar](Menu-bar) |
+| Menu bar: readings, grouped item with outline, hover panels, steadier figures, colours, warnings | [Menu bar](Menu-bar) |
 | Processor, graphics, memory | [Processor, graphics and memory](Processor-graphics-and-memory) |
 | Temperature and fans, network, storage space | [Temperature, network and storage space](Temperature-network-and-storage-space) |
 | Named processes, quitting, background normals, Watchlist | [Who is using it](Who-is-using-it) |
 | Battery state, charge plan, wear, overnight drain | [Battery](Battery) |
-| Power flow, USB power out, power per app, idle apps | [Power](Power) |
+| Power flow, charger details and history, USB power out, power per app, idle apps | [Power](Power) |
 | Energy modes, On Battery settings, Extreme Saver, profiles | [Power controls](Power-controls) |
-| Every notification | [Alerts and notifications](Alerts-and-notifications) |
+| Every notification, and its Quit / Show buttons | [Alerts and notifications](Alerts-and-notifications) |
 | Latest File, Shelf, caches, Downloads tidy-up, clipboard | [Files and storage](Files-and-storage) |
 | Local services on/off | [Switches](Switches) |
-| Dashboard, Mac health, history, Startup Items, This App | [Dashboard, history and this app](Dashboard-history-and-this-app) |
+| Dashboard, Mac health, history, "My Mac today" share card, Startup Items, This App, Report a problem | [Dashboard, history and this app](Dashboard-history-and-this-app) |
 | AI Assistant: an MCP server for Claude Code, Codex and other assistants | [AI Assistant](AI-Assistant) |
 
 ## Guide
@@ -94,6 +94,7 @@ catalogue and everyday scenarios ("a full day on battery", "the battery drops ov
 ## Reference
 
 - [Keyboard shortcuts](Keyboard-shortcuts)
+- [Links for Shortcuts and scripts](Links-for-Shortcuts-and-scripts) — `sparewatt://` links for Extreme Saver, energy modes, panels, dashboard pages and Switches
 - [Where Sparewatt keeps its data](Data-files)
 - [Changelog](Changelog)
 - [Research](Research) — notes on similar Mac apps and what their users complain about, written while designing Sparewatt
@@ -112,7 +113,7 @@ catalogue and everyday scenarios ("a full day on battery", "the battery drops ov
 |---|---|
 | <img src="images/screenshots/dashboard-history.png" width="440"> | <img src="images/screenshots/dashboard-on-battery.png" width="440"> |
 
-Screenshots were taken before the rename; apart from the name, the app looks the same.
+Screenshots are made from a made-up demo dataset: no real names or folders.
 
 ## License
 
