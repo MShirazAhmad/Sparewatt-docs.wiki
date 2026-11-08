@@ -11,6 +11,7 @@
 - [How the estimates work](How-the-estimates-work)
 - [Privacy and permissions](Privacy-and-permissions)
 - [Troubleshooting](Troubleshooting)
+- [What Sparewatt runs and reads](What-Sparewatt-runs-and-reads)
 
 **Features**
 

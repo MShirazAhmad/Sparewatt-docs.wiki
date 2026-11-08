@@ -24,6 +24,7 @@ answers three questions from the menu bar:
 | Hidden-item check | know when macOS hides the menu bar item | no "the app vanished" | [Menu bar](Menu-bar#hidden-item-check) |
 | FILES and SWITCH step aside, steadier figures | no room spent on a 0, no redraw for a wobble | a calmer, cheaper menu bar | [Menu bar](Menu-bar#files-and-switch-step-aside) |
 | Presets, open at login | set up the menu bar in one click, start with the Mac | Minimal, Battery or Everything | [Menu bar](Menu-bar#presets-and-open-at-login) |
+| Menu Bar settings | every menu bar setting on one page | six sections: General, Items, Look, Colours, Alerts, Panels | [Menu bar](Menu-bar#the-menu-bar-settings-page) |
 | Processor and graphics panels | find out who uses the chip | per-app graphics, cores, 2-min peaks | [Processor, graphics and memory](Processor-graphics-and-memory) |
 | Memory panel and forecast | know whether memory is the bottleneck | pressure and swap, warned before slowdowns | [Processor, graphics and memory](Processor-graphics-and-memory#memory-panel) |
 | Temperature and fans | how hot each part is | plain verdicts, no made-up zeros | [Temperature, network and storage space](Temperature-network-and-storage-space) |
@@ -39,7 +40,8 @@ answers three questions from the menu bar:
 | Battery readings and charge state | the true state, not a guess | real fill to 0.1%, measured current | [Battery](Battery) |
 | "Battery state doesn't add up" | catch failing limiters and weak chargers | found in a minute, not weeks | [Battery](Battery#battery-state-doesnt-add-up) |
 | Charge plan | when will I reach 20%? | based on your usual use | [Battery](Battery#charge-plan) |
-| Device batteries | keyboard, mouse, trackpad and AirPods levels | warned once before they run out | [Battery](Battery#device-batteries) |
+| Device batteries | keyboard, mouse, trackpad, headphones, game controller levels, time left each, devices charging from the Mac | warned once before they run out | [Battery](Battery#device-batteries) |
+| Macs without a battery | Mac mini, Mac Studio, iMac, Mac Pro | the Mac's draw from the wall; nothing that doesn't apply | [Battery](Battery#macs-without-a-battery) |
 | Battery wear | how fast the battery ages | an honest trend and when it reaches 80% | [Battery](Battery#battery-wear) |
 | While asleep | why the battery dropped overnight | names the wake reasons | [Battery](Battery#while-asleep-last-24-hours) |
 | Time left, power flow | where the energy goes now | one time-left figure everywhere | [Power](Power) |
@@ -61,6 +63,7 @@ answers three questions from the menu bar:
 | Clipboard | recent copies, pasted as plain text | no stray formatting, secrets skipped | [Files and storage](Files-and-storage#clipboard) |
 | Switches | local services on/off | see and stop background servers | [Switches](Switches) |
 | Dashboard, Overview, Mac health | everything in one window | "All good" or exactly what to look at, slow-downs to cool and restarts included | [Dashboard, history and this app](Dashboard-history-and-this-app) |
+| Find a setting | search every setting from the dashboard sidebar | no hunting through pages | [Dashboard, history and this app](Dashboard-history-and-this-app#find-a-setting) |
 | History and CSV export | look back 30 days | every battery stretch with its top apps | [Dashboard, history and this app](Dashboard-history-and-this-app#history) |
 | "My Mac today" share card | share your Mac's day as one picture | nothing personal on it | [Dashboard, history and this app](Dashboard-history-and-this-app#my-mac-today-share-card) |
 | "My Mac this week", Monday summary | the week in one picture, or one note on Monday | battery time, top drain, data used | [Dashboard, history and this app](Dashboard-history-and-this-app#my-mac-this-week-card) |
@@ -68,6 +71,8 @@ answers three questions from the menu bar:
 | This App | Sparewatt's own cost | a monitor that watches itself | [Dashboard, history and this app](Dashboard-history-and-this-app#this-app) |
 | Export and import settings | keep a copy, move to another Mac | one file, with a backup before any import | [Dashboard, history and this app](Dashboard-history-and-this-app#your-settings-export-import-welcome-again) |
 | Crash log, Report a problem | report a problem with the details a fix needs | you read it before anything is sent | [Dashboard, history and this app](Dashboard-history-and-this-app#crash-log-and-report-a-problem) |
+| Uninstall Sparewatt | remove the app and what it keeps | a list with sizes; files go to the Trash | [Dashboard, history and this app](Dashboard-history-and-this-app#uninstall-sparewatt) |
+| Privacy page | every program, file and permission Sparewatt uses | the same list as the guide, checked against the code | [Dashboard, history and this app](Dashboard-history-and-this-app#privacy-what-sparewatt-runs-and-reads) |
 | `sparewatt://` links | drive Sparewatt from Shortcuts and scripts | Extreme Saver, energy modes, panels, Switches in one step | [Links for Shortcuts and scripts](Links-for-Shortcuts-and-scripts) |
 | AI Assistant (MCP server) | let Claude Code, Codex, Cursor or any MCP app read the readings | ask "why?" in plain words, answered from live data | [AI Assistant](AI-Assistant) |
 

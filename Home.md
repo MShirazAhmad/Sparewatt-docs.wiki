@@ -4,18 +4,21 @@
 
 <p align="center">
 <a href="https://github.com/MShirazAhmad/Sparewatt-docs/releases/latest"><img src="https://badgen.net/github/assets-dl/MShirazAhmad/Sparewatt-docs?label=downloads&color=green&scale=1.4" alt="Total downloads"></a>
-<a href="https://github.com/MShirazAhmad/Sparewatt-docs/releases/latest"><img src="https://img.shields.io/badge/latest-v1.9-blue" alt="Latest release"></a>
+<a href="https://github.com/MShirazAhmad/Sparewatt-docs/releases/latest"><img src="https://img.shields.io/badge/latest-v1.10-blue" alt="Latest release"></a>
 <img src="https://img.shields.io/badge/macOS-14%2B-blue" alt="macOS 14 or later">
 <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free">
 </p>
 
 <p align="center">How to use Sparewatt, the macOS menu bar app that shows what your Mac's processor, graphics, memory, storage, battery and power are doing — and helps you keep battery time for the things you actually use.</p>
 
-<p align="center"><img src="images/linkedin-cover.jpg" width="900" alt="Sparewatt: a free menu bar monitor and power saver for macOS"></p>
+<p align="center"><img src="images/linkedin-cover.jpg" width="900" alt="Sparewatt: a free macOS menu bar app that shows what is draining your battery — the dashboard and the Power panel on battery"></p>
 
-<p align="center"><img src="images/sparewatt-demo.gif" width="900" alt="Sparewatt in 30 seconds"></p>
+<p align="center"><img src="images/sparewatt-demo.gif" width="900" alt="Sparewatt in 15 seconds: the menu bar, the Power panel on battery, the Battery panel, the dashboard and the share card"></p>
 
 This repository holds **documentation only** — no app code. The app itself lives in its own repository.
+
+**Runs on** macOS 14 (Sonoma) or later, on Apple silicon and Intel Macs: MacBooks, and desktop Macs with no battery
+(Mac mini, Mac Studio, iMac, Mac Pro). See [Getting started](Getting-started).
 
 ## Why I built Sparewatt
 
@@ -64,32 +67,33 @@ catalogue and everyday scenarios ("a full day on battery", "the battery drops ov
 
 | Area | Page |
 |---|---|
-| Menu bar: readings, grouped item with outline, hover panels, steadier figures, colours, warnings | [Menu bar](Menu-bar) |
+| Menu bar: readings, grouped item with outline, hover panels, steadier figures, colours, warnings, the Menu Bar settings page | [Menu bar](Menu-bar) |
 | Processor, graphics, memory | [Processor, graphics and memory](Processor-graphics-and-memory) |
 | Temperature and fans, slowing down to cool, network, data used per app, storage space, drive health, Time Machine | [Temperature, network and storage space](Temperature-network-and-storage-space) |
 | Named processes, quitting, background normals, Watchlist | [Who is using it](Who-is-using-it) |
-| Battery state, charge plan, wear, overnight drain, keyboard / mouse / AirPods batteries | [Battery](Battery) |
+| Battery state, charge plan, wear, overnight drain, keyboard / mouse / headphones / game controller batteries with time left, Macs without a battery | [Battery](Battery) |
 | Power flow, charger details and history, USB power out, power per app, idle apps | [Power](Power) |
 | Energy modes, On Battery settings, Extreme Saver, profiles | [Power controls](Power-controls) |
 | Every notification, and its Quit / Show buttons | [Alerts and notifications](Alerts-and-notifications) |
 | Latest File, Shelf, caches, Downloads tidy-up, clipboard | [Files and storage](Files-and-storage) |
 | Local services on/off | [Switches](Switches) |
-| Dashboard, Mac health, history, "My Mac today" and "My Mac this week" cards, Startup Items, This App, settings export, Report a problem | [Dashboard, history and this app](Dashboard-history-and-this-app) |
+| Dashboard, Find a setting, Mac health, history, "My Mac today" and "My Mac this week" cards, Startup Items, This App, settings export, Report a problem, Uninstall, the Privacy page | [Dashboard, history and this app](Dashboard-history-and-this-app) |
 | AI Assistant: an MCP server for Claude Code, Codex and other assistants | [AI Assistant](AI-Assistant) |
 
 ## Guide
 
 | Page | What it covers |
 |---|---|
-| [Getting started](Getting-started) | install, the unsigned-app warning, the welcome window, open at login, presets, moving to another Mac, updating from 1.4 |
+| [Getting started](Getting-started) | what it runs on, install, the unsigned-app warning, the welcome window, open at login, presets, moving to another Mac, updating from 1.4, uninstalling |
 | [Menu bar and panels](Using-the-menu-bar) | the menu bar item, hover panels, what each part shows |
-| [Battery and power](Using-battery-and-power) | power per app, idle-app suggestions, charge plan, wear, charger and sleep checks |
+| [Battery and power](Using-battery-and-power) | power per app, idle-app suggestions, charge plan, wear, charger and sleep checks, device batteries, Macs without a battery |
 | [Controls](Using-the-controls) | energy modes, On Battery settings, Extreme Saver, profiles, Watchlist, Switches, alerts |
 | [Files and storage](Using-files-and-storage) | Latest File, the Shelf, Downloads tidy-up, caches, folder sizes, clipboard |
-| [Dashboard and history](Using-the-dashboard-and-history) | the dashboard window, history charts, battery stretches, CSV export, Mac health |
+| [Dashboard and history](Using-the-dashboard-and-history) | the dashboard window, Find a setting, history charts, battery stretches, CSV export, Mac health, the Privacy page |
 | [How the estimates work](How-the-estimates-work) | energy impact, watts per app, battery time gained, the idle-app rule |
 | [Privacy and permissions](Privacy-and-permissions) | what stays on your Mac, which prompts appear and why |
 | [Troubleshooting](Troubleshooting) | hidden menu bar item, missing readings, password and permission prompts |
+| [What Sparewatt runs and reads](What-Sparewatt-runs-and-reads) | every program it starts, every file it reads or writes, every permission it may ask for, its network use |
 
 ## Reference
 
