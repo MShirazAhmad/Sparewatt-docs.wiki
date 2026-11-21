@@ -69,7 +69,7 @@ catalogue and everyday scenarios ("a full day on battery", "the battery drops ov
 |---|---|
 | Menu bar: readings, grouped item with outline, hover panels, steadier figures, colours, warnings, the Menu Bar settings page | [Menu bar](Menu-bar) |
 | Processor, graphics, memory | [Processor, graphics and memory](Processor-graphics-and-memory) |
-| Temperature and fans, slowing down to cool, network, data used per app, storage space, drive health, Time Machine | [Temperature, network and storage space](Temperature-network-and-storage-space) |
+| Temperature and fans, slowing down to cool, network, the connection and internet check, data used per app, storage space, drive health, Time Machine | [Temperature, network and storage space](Temperature-network-and-storage-space) |
 | Named processes, quitting, background normals, Watchlist | [Who is using it](Who-is-using-it) |
 | Battery state, charge plan, wear, what keeps the Mac awake, overnight drain, keyboard / mouse / headphones / game controller batteries with time left, Macs without a battery | [Battery](Battery) |
 | Power flow, charger details and history, USB power out, power per app, idle apps | [Power](Power) |

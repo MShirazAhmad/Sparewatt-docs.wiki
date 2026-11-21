@@ -29,6 +29,7 @@ answers three questions from the menu bar:
 | Memory panel and forecast | know whether memory is the bottleneck | pressure and swap, warned before slowdowns | [Processor, graphics and memory](Processor-graphics-and-memory#memory-panel) |
 | Temperature and fans | how hot each part is | plain verdicts, no made-up zeros | [Temperature, network and storage space](Temperature-network-and-storage-space) |
 | Network | who downloads and uploads | catches background transfers | [Temperature, network and storage space](Temperature-network-and-storage-space#network) |
+| Connection and internet check | Wi-Fi signal, router and internet round trips, IP, VPN; told when the internet drops | weak Wi-Fi, slow router or outage, told apart | [Temperature, network and storage space](Temperature-network-and-storage-space#connection-and-internet-check) |
 | Data used per app | internet data today and this week, per app | a hotspot or capped plan under control | [Temperature, network and storage space](Temperature-network-and-storage-space#data-used-per-app) |
 | Storage space, drive health, Time Machine | where the space went, and whether it is safe | purgeable space explained; a failing drive or old backup flagged | [Temperature, network and storage space](Temperature-network-and-storage-space#storage-space) |
 | "Using the most" lists | name the apps behind every number | plain words for cryptic processes | [Who is using it](Who-is-using-it) |
