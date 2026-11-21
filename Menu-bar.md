@@ -307,6 +307,8 @@ screen, or not shown by macOS) and a button that opens System Settings → Menu 
 - *Turn Extreme Saver On / Off*
 - *Keep Awake*: for a length, *Until* a time, *While an App Runs*, *Until I Turn It Off*, and *Keep the Screen On Too*;
   ticked and named with its end while on ([Keep awake](Power-controls#keep-awake))
+- *Eject "Backup"* for one disk, or *Eject* with each disk and *Eject All*, while a disk other than the startup disk
+  is connected ([Other disks](Temperature-network-and-storage-space#other-disks))
 - your **Switches** with a tick when on, and *Manage switches…*
 - *Quit Sparewatt*
 

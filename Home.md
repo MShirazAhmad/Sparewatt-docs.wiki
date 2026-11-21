@@ -69,7 +69,7 @@ catalogue and everyday scenarios ("a full day on battery", "the battery drops ov
 |---|---|
 | Menu bar: readings, grouped item with outline, hover panels, steadier figures, colours, warnings, the Menu Bar settings page | [Menu bar](Menu-bar) |
 | Processor, graphics, memory | [Processor, graphics and memory](Processor-graphics-and-memory) |
-| Temperature and fans, slowing down to cool, network, the connection and internet check, data used per app, storage space, drive health, Time Machine | [Temperature, network and storage space](Temperature-network-and-storage-space) |
+| Temperature and fans, slowing down to cool, network, the connection and internet check, data used per app, storage space, drive health, Time Machine, other disks | [Temperature, network and storage space](Temperature-network-and-storage-space) |
 | Named processes, quitting, background normals, Watchlist | [Who is using it](Who-is-using-it) |
 | Battery state, charge plan, wear, what keeps the Mac awake, overnight drain, keyboard / mouse / headphones / game controller batteries with time left, Macs without a battery | [Battery](Battery) |
 | Power flow, charger details and history, USB power out, power per app, idle apps | [Power](Power) |
@@ -88,7 +88,7 @@ catalogue and everyday scenarios ("a full day on battery", "the battery drops ov
 | [Menu bar and panels](Using-the-menu-bar) | the menu bar item, hover panels, what each part shows |
 | [Battery and power](Using-battery-and-power) | power per app, idle-app suggestions, charge plan, wear, charger and sleep checks, device batteries, Macs without a battery |
 | [Controls](Using-the-controls) | energy modes, On Battery settings, Extreme Saver, profiles, Watchlist, Switches, alerts |
-| [Files and storage](Using-files-and-storage) | Latest File, the Shelf, Downloads tidy-up, caches, folder sizes, clipboard |
+| [Files and storage](Using-files-and-storage) | Latest File, the Shelf, Downloads tidy-up, caches, folder sizes, other disks, clipboard |
 | [Dashboard and history](Using-the-dashboard-and-history) | the dashboard window, Find a setting, history charts, battery stretches, CSV export, Mac health, the Privacy page |
 | [How the estimates work](How-the-estimates-work) | energy impact, watts per app, battery time gained, the idle-app rule |
 | [Privacy and permissions](Privacy-and-permissions) | what stays on your Mac, which prompts appear and why |
