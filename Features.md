@@ -44,6 +44,7 @@ answers three questions from the menu bar:
 | Device batteries | keyboard, mouse, trackpad, headphones, game controller levels, time left each, devices charging from the Mac | warned once before they run out | [Battery](Battery#device-batteries) |
 | Macs without a battery | Mac mini, Mac Studio, iMac, Mac Pro | the Mac's draw from the wall; nothing that doesn't apply | [Battery](Battery#macs-without-a-battery) |
 | Battery wear | how fast the battery ages | an honest trend and when it reaches 80% | [Battery](Battery#battery-wear) |
+| Keeping your Mac awake | why the Mac didn't sleep or the screen stayed on | names the app, says how long, quits it from the row | [Battery](Battery#keeping-your-mac-awake) |
 | While asleep | why the battery dropped overnight | names the wake reasons | [Battery](Battery#while-asleep-last-24-hours) |
 | Time left, power flow | where the energy goes now | one time-left figure everywhere | [Power](Power) |
 | Power going out to USB devices | what charging a phone or powering a drive costs | measured per port, not the allowance | [Power](Power#power-going-out-to-usb-devices) |
@@ -85,6 +86,8 @@ answers three questions from the menu bar:
 **"My battery drains fast and I don't know why."** Open [power per app](Power#power-per-app-share-of-battery-drain) and the [time left](Power#time-left). Check [background activity](Who-is-using-it#background-activity-and-what-is-normal) for anything unusual and [busy with no window](Who-is-using-it#busy-with-no-window-on-screen) for hidden apps. Then add a [Watchlist](Who-is-using-it#watchlist) rule for the offender.
 
 **The battery drops overnight.** [While asleep](Battery#while-asleep-last-24-hours) names the wake reasons. Turn off Power Nap and network wakes in [On Battery settings](Power-controls#on-battery-settings).
+
+**The Mac didn't sleep while I was away.** [Keeping your Mac awake](Battery#keeping-your-mac-awake) lists what kept it awake and for how long; quit it from its row.
 
 **Running local AI models or dev servers.** Put Ollama, LM Studio, databases and web servers on [Switches](Switches) with *Stop on battery*. Watch the [graphics panel](Processor-graphics-and-memory#graphics-panel) and [memory pressure](Processor-graphics-and-memory#memory-panel) while a model runs.
 
