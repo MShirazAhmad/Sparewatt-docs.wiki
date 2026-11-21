@@ -73,7 +73,7 @@ catalogue and everyday scenarios ("a full day on battery", "the battery drops ov
 | Named processes, quitting, background normals, Watchlist | [Who is using it](Who-is-using-it) |
 | Battery state, charge plan, wear, what keeps the Mac awake, overnight drain, keyboard / mouse / headphones / game controller batteries with time left, Macs without a battery | [Battery](Battery) |
 | Power flow, charger details and history, USB power out, power per app, idle apps | [Power](Power) |
-| Energy modes, On Battery settings, Extreme Saver, profiles | [Power controls](Power-controls) |
+| Energy modes, On Battery settings, Extreme Saver, keep awake, profiles | [Power controls](Power-controls) |
 | Every notification, and its Quit / Show buttons | [Alerts and notifications](Alerts-and-notifications) |
 | Latest File, Shelf, caches, Downloads tidy-up, clipboard | [Files and storage](Files-and-storage) |
 | Local services on/off | [Switches](Switches) |
