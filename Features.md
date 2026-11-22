@@ -82,6 +82,7 @@ answers three questions from the menu bar:
 | Privacy page | every program, file and permission Sparewatt uses | the same list as the guide, checked against the code | [Dashboard, history and this app](Dashboard-history-and-this-app#privacy-what-sparewatt-runs-and-reads) |
 | `sparewatt://` links | drive Sparewatt from Shortcuts and scripts | Extreme Saver, energy modes, panels, Switches in one step | [Links for Shortcuts and scripts](Links-for-Shortcuts-and-scripts) |
 | AI Assistant (MCP server) | let Claude Code, Codex, Cursor or any MCP app read the readings | ask "why?" in plain words, answered from live data | [AI Assistant](AI-Assistant) |
+| Reading values in Shortcuts | a local address that Shortcuts' Get Contents of URL reads: battery %, time left, load and more | automations of your own that act on a reading | [AI Assistant](AI-Assistant#reading-values-in-shortcuts) |
 
 ## Use cases: which features help when
 

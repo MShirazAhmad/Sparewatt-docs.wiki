@@ -79,6 +79,7 @@ catalogue and everyday scenarios ("a full day on battery", "the battery drops ov
 | Local services on/off | [Switches](Switches) |
 | Dashboard, Find a setting, Mac health, history, "My Mac today" and "My Mac this week" cards, Startup Items, This App, settings export, Report a problem, Uninstall, the Privacy page | [Dashboard, history and this app](Dashboard-history-and-this-app) |
 | AI Assistant: an MCP server for Claude Code, Codex and other assistants | [AI Assistant](AI-Assistant) |
+| Reading values in Shortcuts: battery %, time left and more for your own automations | [AI Assistant](AI-Assistant#reading-values-in-shortcuts) |
 
 ## Guide
 
