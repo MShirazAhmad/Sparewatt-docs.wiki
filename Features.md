@@ -61,7 +61,7 @@ answers three questions from the menu bar:
 | On Battery settings | what the Mac may do unplugged | overnight drain fixed in one page | [Power controls](Power-controls#on-battery-settings) |
 | Extreme Saver | every saving in one switch | freezes apps without losing work | [Power controls](Power-controls#extreme-saver) |
 | Keep awake | stop the Mac or screen sleeping for a while | for a time, until a time, or while an app runs; ends by itself | [Power controls](Power-controls#keep-awake) |
-| Profiles | situation presets | one click per situation | [Power controls](Power-controls#profiles) |
+| Profiles | situation presets, offered by themselves at a time or when a display connects | one click per situation | [Power controls](Power-controls#profiles) |
 | Alerts and notifications | told once, when it matters | no repeated nagging; Quit and Show buttons | [Alerts and notifications](Alerts-and-notifications) |
 | Latest File | the newest file, ready to drag | no Finder hunting | [Files and storage](Files-and-storage) |
 | The Shelf, floating Shelf, drop zone | collect files, then move or send together | fewer drags, fewer windows | [Files and storage](Files-and-storage#the-shelf) |
