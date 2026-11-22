@@ -72,6 +72,7 @@ answers three questions from the menu bar:
 | Dashboard, Overview, Mac health | everything in one window | "All good" or exactly what to look at, slow-downs to cool and restarts included | [Dashboard, history and this app](Dashboard-history-and-this-app) |
 | Find a setting | search every setting from the dashboard sidebar | no hunting through pages | [Dashboard, history and this app](Dashboard-history-and-this-app#find-a-setting) |
 | History, Replay my day and CSV export | look back 30 days (charge, power, processor, memory, graphics, network, disk), watch a day again | every battery stretch with its top apps; energy per app on battery and on the charger | [Dashboard, history and this app](Dashboard-history-and-this-app#history) |
+| Widgets | Battery (small) and Mac at a glance (medium) for the desktop or Notification Center | the charge and the Mac's load in sight without opening anything | [Dashboard, history and this app](Dashboard-history-and-this-app#widgets) |
 | "My Mac today" share card | share your Mac's day as one picture | nothing personal on it | [Dashboard, history and this app](Dashboard-history-and-this-app#my-mac-today-share-card) |
 | "My Mac this week", Monday summary | the week in one picture, or one note on Monday | battery time, top drain, data used | [Dashboard, history and this app](Dashboard-history-and-this-app#my-mac-this-week-card) |
 | Startup Items | what starts on its own | spot background helpers | [Dashboard, history and this app](Dashboard-history-and-this-app#startup-items) |
