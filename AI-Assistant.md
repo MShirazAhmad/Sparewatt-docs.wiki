@@ -47,7 +47,7 @@ If you changed the port, use your port in place of 7319. Each copy button on the
 | `get_battery` | battery now, plus [wear](Battery#battery-wear) per day, each stretch on battery and the [battery used per app](Power#battery-used-per-app-last-7-days), for up to 30 days |
 | `get_history` | the per-minute [History](Dashboard-history-and-this-app#history) (charge, watts, processor, temperature), up to 30 days |
 | `get_insights` | unusual background processes, apps busy with no window, swap growth, what woke the Mac, [idle apps](Power#idle-apps-on-battery) worth quitting, and your [Watchlist](Who-is-using-it#watchlist) with its recent alerts |
-| `list_switches` | your [Switches](Switches) and whether each is on |
+| `list_switches` | your [Switches](Switches) and whether each is on, with its status line, progress in percent and log file when it has them |
 | `open_dashboard` | opens a dashboard page on your screen, to show you something |
 
 **Only with *Allow changes* on** (off until you turn it on):

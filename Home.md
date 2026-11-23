@@ -15,6 +15,8 @@
 
 <p align="center"><img src="images/sparewatt-demo.gif" width="900" alt="Sparewatt in 15 seconds: the menu bar, the Power panel on battery, the Battery panel, the dashboard and the share card"></p>
 
+These pages are also a website: **[mshirazahmad.github.io/Sparewatt-docs](https://mshirazahmad.github.io/Sparewatt-docs/)**.
+
 **Runs on** macOS 14 (Sonoma) or later, on Apple silicon and Intel Macs: MacBooks, and desktop Macs with no battery
 (Mac mini, Mac Studio, iMac, Mac Pro). See [Getting started](Getting-started).
 
@@ -76,13 +78,14 @@ catalogue and everyday scenarios ("a full day on battery", "the battery drops ov
 | Energy modes, On Battery settings, Extreme Saver, keep awake, profiles | [Power controls](Power-controls) |
 | Every notification, and its Quit / Show buttons | [Alerts and notifications](Alerts-and-notifications) |
 | Latest File, Shelf, caches, Downloads tidy-up, clipboard | [Files and storage](Files-and-storage) |
-| Local services on/off | [Switches](Switches) |
+| Local services on/off, with a progress line and bar for long jobs | [Switches](Switches) |
 | Dashboard, Find a setting, Mac health, history, "My Mac today" and "My Mac this week" cards, Startup Items, This App, settings export, Report a problem, Uninstall, the Privacy page | [Dashboard, history and this app](Dashboard-history-and-this-app) |
 | Widgets for the desktop and Notification Center: Battery, and Mac at a glance | [Widgets](Dashboard-history-and-this-app#widgets) |
 | AI Assistant: an MCP server for Claude Code, Codex and other assistants | [AI Assistant](AI-Assistant) |
 | Reading values in Shortcuts: battery %, time left and more for your own automations | [AI Assistant](AI-Assistant#reading-values-in-shortcuts) |
 | Keyboard shortcuts that work from any app, each one changeable or off | [Keyboard shortcuts](Keyboard-shortcuts) |
 | In English, German and Spanish, following your Mac's language | [Language](Getting-started#language) |
+| Updates that install with one click, checked against the release's SHA-256 | [Updates](Getting-started#updates) |
 
 ## Guide
 
@@ -98,6 +101,7 @@ catalogue and everyday scenarios ("a full day on battery", "the battery drops ov
 | [Privacy and permissions](Privacy-and-permissions) | what stays on your Mac, which prompts appear and why |
 | [Troubleshooting](Troubleshooting) | hidden menu bar item, missing readings, password and permission prompts |
 | [What Sparewatt runs and reads](What-Sparewatt-runs-and-reads) | every program it starts, every file it reads or writes, every permission it may ask for, its network use |
+| [Developer guide](Developer-guide) | setting up switches for your own servers and jobs, showing a job's progress and log (worked example: a nightly cloud backup), `switches.json` by hand, driving Sparewatt from scripts |
 
 ## Reference
 
