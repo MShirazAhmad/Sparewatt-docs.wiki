@@ -82,12 +82,13 @@ catalogue and everyday scenarios ("a full day on battery", "the battery drops ov
 | AI Assistant: an MCP server for Claude Code, Codex and other assistants | [AI Assistant](AI-Assistant) |
 | Reading values in Shortcuts: battery %, time left and more for your own automations | [AI Assistant](AI-Assistant#reading-values-in-shortcuts) |
 | Keyboard shortcuts that work from any app, each one changeable or off | [Keyboard shortcuts](Keyboard-shortcuts) |
+| In English, German and Spanish, following your Mac's language | [Language](Getting-started#language) |
 
 ## Guide
 
 | Page | What it covers |
 |---|---|
-| [Getting started](Getting-started) | what it runs on, install, the unsigned-app warning, the welcome window, open at login, presets, moving to another Mac, updating from 1.4, uninstalling |
+| [Getting started](Getting-started) | what it runs on, install, the unsigned-app warning, the welcome window, language, open at login, presets, moving to another Mac, updating from 1.4, uninstalling |
 | [Menu bar and panels](Using-the-menu-bar) | the menu bar item, hover panels, what each part shows |
 | [Battery and power](Using-battery-and-power) | power per app, idle-app suggestions, charge plan, wear, charger and sleep checks, device batteries, Macs without a battery |
 | [Controls](Using-the-controls) | energy modes, On Battery settings, Extreme Saver, profiles, Watchlist, Switches, alerts |
